@@ -1,0 +1,84 @@
+/* Reset dan font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff9c4; /* kuning cerah */
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, #33691e, #8bc34a); /* hijau tua → hijau muda */
+    color: white;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 20px;
+}
+
+/* LIST PENGUMUMAN */
+ul#pengumuman-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul#pengumuman-list li {
+    background: #f1f8e9; /* hijau muda lembut */
+    margin: 12px 0;
+    padding: 20px;
+    border-left: 6px solid #33691e; /* hijau tua di sisi kiri */
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+ul#pengumuman-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+/* TANGGAL */
+.tanggal {
+    font-size: 0.85em;
+    color: #2e7d32; /* hijau tua */
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* TOMBOL KEMBALI */
+.btn-kembali {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: #33691e; /* hijau tua */
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-kembali:hover {
+    background-color: #558b2f; /* hijau lebih terang pas hover */
+    transform: translateY(-2px);
+}
+
+/* RESPONSIF HP */
+@media screen and (max-width: 600px) {
+    ul#pengumuman-list li {
+        padding: 15px;
+    }
+    .btn-kembali {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+}
